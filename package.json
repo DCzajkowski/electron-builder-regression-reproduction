@@ -1,4 +1,8 @@
 {
   "name": "electron-builder-playground",
-  "packageManager": "yarn@4.6.0"
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "packageManager": "yarn@4.10.3"
 }

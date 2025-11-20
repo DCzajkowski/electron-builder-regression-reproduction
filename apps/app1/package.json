@@ -1,0 +1,15 @@
+{
+  "name": "app1",
+  "version": "0.0.0",
+  "scripts": {
+    "serve": "electron ./index.js",
+    "rebuild:deps": "yarn electron-builder install-app-deps"
+  },
+  "dependencies": {
+    "better-sqlite3-multiple-ciphers": "^12.2.0"
+  },
+  "devDependencies": {
+    "electron": "37.7.1",
+    "electron-builder": "26.0.13"
+  }
+}
