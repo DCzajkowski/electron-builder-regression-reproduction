@@ -1,5 +1,5 @@
 {
-  "name": "electron-builder-playground",
+  "name": "electron-builder-regression-reproduction",
   "private": true,
   "workspaces": [
     "apps/*"
