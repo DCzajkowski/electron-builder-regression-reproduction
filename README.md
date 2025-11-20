@@ -28,3 +28,7 @@ When changing electron-version when debugging:
 
 1. Change version of electron-builder in apps/app1/package.json
 2. `rm -rf node_modules/better-sqlite3-multiple-ciphers && yarn && yarn workspace app1 rebuild:deps`
+
+> Note: I've committed `apps/app1/node_modules`, because that changes the behavior and matches our production setup. In
+> our app, all dependencies are hoisted to the root `node_modules` folder. However, Vite creates its own `node_modules`
+> folder in the apps/app1 folder with its cache. There are no dependencies there!
